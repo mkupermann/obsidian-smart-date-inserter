@@ -1,0 +1,9 @@
+{
+  "id": "smart-date-inserter",
+  "name": "Smart Date Inserter",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Insert dates quickly with natural language: today, tomorrow, +3d, next week, etc. Multiple formats supported.",
+  "author": "Michael Kupermann",
+  "isDesktopOnly": false
+}

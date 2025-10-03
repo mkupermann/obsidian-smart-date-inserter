@@ -1,0 +1,128 @@
+/* Smart Date Inserter Plugin */
+
+.date-picker-modal {
+    padding: 20px;
+    min-width: 450px;
+}
+
+.date-picker-modal h3 {
+    margin: 0 0 20px 0;
+}
+
+.date-picker-modal h4 {
+    margin: 15px 0 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+/* Quick dates section */
+.date-quick-section {
+    margin-bottom: 20px;
+}
+
+.date-quick-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.date-quick-btn {
+    padding: 10px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 6px;
+    background: var(--background-secondary);
+    color: var(--text-normal);
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+.date-quick-btn:hover {
+    background: var(--interactive-accent);
+    color: white;
+    border-color: var(--interactive-accent);
+    transform: translateY(-2px);
+}
+
+/* Relative date section */
+.date-relative-section {
+    margin-bottom: 20px;
+}
+
+.date-hint {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin: 4px 0 8px 0;
+    font-style: italic;
+}
+
+.date-relative-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 6px;
+    background: var(--background-primary);
+    color: var(--text-normal);
+    font-size: 14px;
+    font-family: var(--font-monospace);
+}
+
+.date-relative-input:focus {
+    outline: none;
+    border-color: var(--interactive-accent);
+}
+
+/* Format section */
+.date-format-section {
+    margin-top: 20px;
+}
+
+.date-format-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.date-format-btn {
+    padding: 8px 12px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 6px;
+    background: var(--background-secondary);
+    color: var(--text-normal);
+    cursor: pointer;
+    font-size: 12px;
+    font-family: var(--font-monospace);
+    transition: all 0.2s ease;
+}
+
+.date-format-btn:hover {
+    background: var(--background-modifier-hover);
+    border-color: var(--interactive-accent);
+}
+
+.date-format-btn.active {
+    background: var(--interactive-accent);
+    color: white;
+    border-color: var(--interactive-accent);
+}
+
+/* Settings */
+.date-settings h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+    font-size: 1em;
+    font-weight: 600;
+    border-bottom: 1px solid var(--background-modifier-border);
+    padding-bottom: 8px;
+}
+
+.date-settings ul {
+    margin-left: 1.5em;
+    color: var(--text-muted);
+}
+
+.date-settings ul li {
+    margin-bottom: 0.3em;
+}
